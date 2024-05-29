@@ -7,4 +7,4 @@ https://www.youtube.com/results?search_query=cpp+conference+performance
 
 https://github.com/scylladb/seastar/tree/master  
 
-Topics: const, auto, lamda functions, templates, constexpr, 
+Topics: const, auto, lamda functions, templates, constexpr, typeid, 
