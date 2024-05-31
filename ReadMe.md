@@ -9,4 +9,4 @@ https://github.com/scylladb/seastar/tree/master
 
 https://medium.com/@mubosarhaye/demystifying-c-code-profiling-a-guide-with-top-tools-9fa0b12c0253
 
-Topics: const, auto, lamda functions, templates, constexpr, typeid, 
+Topics: const, auto, lamda functions, templates, template specialization, template instantiation implicit/explicit, variadic templates, parameter packs, constexpr, typeid, type_traits, 
