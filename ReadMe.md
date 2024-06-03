@@ -11,6 +11,8 @@ https://medium.com/@mubosarhaye/demystifying-c-code-profiling-a-guide-with-top-t
 
 Topics: const, auto, lamda functions, templates, template specialization, template instantiation implicit/explicit, variadic templates, parameter packs, constexpr, typeid, type_traits, decltype, forward, lvalue/rvalue, lreference/rreference
 
+https://gcc.gnu.org/onlinedocs/gcc-4.7.2/libstdc++/api/a01472_source.html
+
 C++ reference
 
 https://en.cppreference.com/
