@@ -9,4 +9,23 @@ https://github.com/scylladb/seastar/tree/master
 
 https://medium.com/@mubosarhaye/demystifying-c-code-profiling-a-guide-with-top-tools-9fa0b12c0253
 
-Topics: const, auto, lamda functions, templates, template specialization, template instantiation implicit/explicit, variadic templates, parameter packs, constexpr, typeid, type_traits, decltype, 
+Topics: const, auto, lamda functions, templates, template specialization, template instantiation implicit/explicit, variadic templates, parameter packs, constexpr, typeid, type_traits, decltype, forward
+
+C++ reference
+
+https://en.cppreference.com/
+https://learn.microsoft.com/en-us/cpp/cpp/cpp-language-reference?view=msvc-170
+
+
+coding styles
+
+suggestions 
+https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
+
+style guide for c++
+https://google.github.io/styleguide/cppguide.html
+
+
+official view 
+https://www.youtube.com/watch?v=2BuJjaGuInI
+CppCon channel youtube
