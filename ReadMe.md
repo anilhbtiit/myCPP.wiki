@@ -1,4 +1,6 @@
 References:
+Training: https://github.com/noteonbg/siemens_poc/blob/main/readme.txt
+
 https://github.com/bhartik021/Data-Structure-Algorithm  
 
 https://cppinsights.io/    
